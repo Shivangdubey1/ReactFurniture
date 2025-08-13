@@ -1,0 +1,21 @@
+/* Navbar.css */
+.navbar {
+  background-color: #ffffff;
+  padding: 1rem 0;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+.navbar-brand {
+  font-size: 1.8rem;
+  color: #333;
+}
+
+.nav-link {
+  color: #555;
+  margin: 0 0.5rem;
+  font-weight: 500;
+}
+
+.nav-link:hover {
+  color: #000;
+}
